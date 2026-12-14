@@ -26,12 +26,8 @@
     <Compile Include="C0011_Parameter_Beam_Column.cs" />
     <Compile Include="C002_AddParameters.cs" />
     <Compile Include="Class1.cs" />
-    <Compile Include="Class2.cs" />
-    <Compile Include="Class3.cs" />
-    <Compile Include="CreateSlabByPoint.cs" />
     <Compile Include="D001_SaveText.cs" />
     <Compile Include="E001_GetCoordinates.cs" />
-    <Compile Include="E003_Delete_Element.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="baitap3-11.addin" CopyToOutputDirectory="PreserveNewest" />
