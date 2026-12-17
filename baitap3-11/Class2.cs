@@ -48,17 +48,7 @@ namespace baitap3_11
                     else
                         return defName + seperator + id.Value.ToString();
                 case StorageType.Integer:
-                    if (para.Definition.GetDataType() == SpecTypeId.Boolean.YesNo)
-                    {
-                        if (para.AsInteger() == 0)
-                            return defName + seperator + "False";
-                        else
-                            return defName + seperator + "True";
-                    }
-                    else
-                    {
-                        return defName + seperator + para.AsInteger().ToString();
-                    }
+                    return defName + seperator + para.AsValueString();
                 case StorageType.String:
                     return defName + seperator + para.AsString();
                 default:

@@ -2,7 +2,7 @@
 <RevitAddIns>
   <AddIn Type="Command">
     <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{454b2195-1d23-4d67-baf4-31d73a90ae29}</AddInId>
+    <AddInId>{218705f5-4867-468d-8d77-442498c4bacd}</AddInId>
     <FullClassName>baitap3_11.B003_MaterialFilter</FullClassName>
     <Text>B003_MaterialFilter</Text>
     <VendorId>USER</VendorId>
@@ -11,25 +11,7 @@
   </AddIn>
   <AddIn Type="Command">
     <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{8964fd96-86ae-40da-8c35-66c973c18289}</AddInId>
-    <FullClassName>baitap3_11.C0011_Parameter_Beam_Column</FullClassName>
-    <Text>C0011_Parameter_Beam_Column</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{77a1202a-78a1-400f-a6c6-a760f2668693}</AddInId>
-    <FullClassName>baitap3_11.C002_AddParameters</FullClassName>
-    <Text>C002_AddParameters</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{999a8eca-11e3-49b6-9469-a350ae638e02}</AddInId>
+    <AddInId>{d786de8e-7de0-474b-9d8f-2d3a0eebad54}</AddInId>
     <FullClassName>baitap3_11.Class1</FullClassName>
     <Text>Class1</Text>
     <VendorId>USER</VendorId>
@@ -38,7 +20,7 @@
   </AddIn>
   <AddIn Type="Command">
     <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{11a9f561-7dfc-4488-9365-c521f3876d4f}</AddInId>
+    <AddInId>{03087a8c-876f-4257-ba28-88473462c08d}</AddInId>
     <FullClassName>baitap3_11.Class2</FullClassName>
     <Text>Class2</Text>
     <VendorId>USER</VendorId>
@@ -47,45 +29,9 @@
   </AddIn>
   <AddIn Type="Command">
     <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{c946a232-0490-4e41-bba5-e007136c5d3e}</AddInId>
+    <AddInId>{1d74f93e-5359-446e-a982-74b6ddc2cdad}</AddInId>
     <FullClassName>baitap3_11.Class3</FullClassName>
     <Text>Class3</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{22fed7ee-c674-4ea8-8a21-b354c036a8ca}</AddInId>
-    <FullClassName>baitap3_11.CreateSlabByPoint</FullClassName>
-    <Text>CreateSlabByPoint</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{6ad92c2a-b072-47c5-bfb1-2bd1013e67e8}</AddInId>
-    <FullClassName>baitap3_11.D001_SaveText</FullClassName>
-    <Text>D001_SaveText</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{0002072f-d0b0-424f-9112-813924f03c45}</AddInId>
-    <FullClassName>baitap3_11.E001_GetCoordinates</FullClassName>
-    <Text>E001_GetCoordinates</Text>
-    <VendorId>USER</VendorId>
-    <VendorDescription>Personal Revit API exercises</VendorDescription>
-    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
-  </AddIn>
-  <AddIn Type="Command">
-    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
-    <AddInId>{c03f2f75-9f58-4699-849c-72d5b79af677}</AddInId>
-    <FullClassName>baitap3_11.E003_Delete_Element</FullClassName>
-    <Text>E003_Delete_Element</Text>
     <VendorId>USER</VendorId>
     <VendorDescription>Personal Revit API exercises</VendorDescription>
     <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
