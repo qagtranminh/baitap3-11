@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{4540c3b9-d419-44c9-9de4-7a7a7dc23409}</AddInId>
+    <FullClassName>baitap3_11.Class1</FullClassName>
+    <Text>Class1</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{f41dc502-1219-47ed-8a7f-21352db30ffa}</AddInId>
+    <FullClassName>baitap3_11.D001_SaveText</FullClassName>
+    <Text>D001_SaveText</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{3d325772-8e9f-4489-bfe2-30ed7ecd8508}</AddInId>
+    <FullClassName>baitap3_11.E001_GetCoordinates</FullClassName>
+    <Text>E001_GetCoordinates</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{e0f990c5-bc6e-45ee-9bdd-92d4aea3c05d}</AddInId>
+    <FullClassName>baitap3_11.E003_Delete_Element</FullClassName>
+    <Text>E003_Delete_Element</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{ff823106-af27-4e51-a455-6899e5fe281f}</AddInId>
+    <FullClassName>baitap3_11.F001_ErrorMessage</FullClassName>
+    <Text>F001_ErrorMessage</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{ebb1df95-9884-44f4-96f3-3b089877cba0}</AddInId>
+    <FullClassName>baitap3_11.F001_ErrorMessage_ColumnBeam</FullClassName>
+    <Text>F001_ErrorMessage_ColumnBeam</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+</RevitAddIns>
