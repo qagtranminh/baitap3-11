@@ -1,7 +1,9 @@
-using Autodesk.Revit.Attributes;
+﻿using Autodesk.Revit.Attributes;
 using Autodesk.Revit.DB;
 using Autodesk.Revit.UI;
+using System.Collections.Generic;
 using System.Windows.Forms;
+using System.Xml.Linq;
 
 namespace baitap3_11
 {
@@ -20,7 +22,7 @@ namespace baitap3_11
             List<ElementId> deletedTotal = new List<ElementId>();
             foreach (ElementId elemId in ids)
             {
-                
+
                 if (doc.GetElement(elemId) == null)
                 {
                     continue;
