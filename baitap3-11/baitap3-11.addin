@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{218705f5-4867-468d-8d77-442498c4bacd}</AddInId>
+    <FullClassName>baitap3_11.B003_MaterialFilter</FullClassName>
+    <Text>B003_MaterialFilter</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{d786de8e-7de0-474b-9d8f-2d3a0eebad54}</AddInId>
+    <FullClassName>baitap3_11.Class1</FullClassName>
+    <Text>Class1</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{03087a8c-876f-4257-ba28-88473462c08d}</AddInId>
+    <FullClassName>baitap3_11.Class2</FullClassName>
+    <Text>Class2</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>C:\Users\Admin\AppData\Roaming\Autodesk\Revit\Addins\2025\baitap3-11.dll</Assembly>
+    <AddInId>{1d74f93e-5359-446e-a982-74b6ddc2cdad}</AddInId>
+    <FullClassName>baitap3_11.Class3</FullClassName>
+    <Text>Class3</Text>
+    <VendorId>USER</VendorId>
+    <VendorDescription>Personal Revit API exercises</VendorDescription>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+  </AddIn>
+</RevitAddIns>
